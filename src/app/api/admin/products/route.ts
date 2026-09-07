@@ -50,3 +50,29 @@ export async function POST(req: Request) {
     return NextResponse.json({ message: error.message || 'Server Error' }, { status: 500 });
   }
 }
+
+export async function DELETE(req: Request) {
+  try {
+    if (!(await isAdmin())) {
+      return NextResponse.json({ message: 'Unauthorized' }, { status: 401 });
+    }
+
+    await connectToDatabase();
+    const body = await req.json();
+    const { ids } = body;
+
+    if (!ids || !Array.isArray(ids) || ids.length === 0) {
+      return NextResponse.json({ message: 'Product IDs array is required' }, { status: 400 });
+    }
+
+    const result = await Product.deleteMany({ _id: { $in: ids } });
+
+    return NextResponse.json({
+      message: `Successfully deleted ${result.deletedCount} product(s)`,
+      deletedCount: result.deletedCount,
+    });
+  } catch (error: any) {
+    return NextResponse.json({ message: error.message || 'Server Error' }, { status: 500 });
+  }
+}
+

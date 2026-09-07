@@ -78,6 +78,26 @@ const productSchema = new mongoose.Schema(
     sku: {
       type: String,
     },
+    subcategory: {
+      type: String,
+    },
+    weight: {
+      type: String,
+    },
+    unit: {
+      type: String,
+    },
+    origin: {
+      type: String,
+    },
+    tags: [
+      {
+        type: String,
+      }
+    ],
+    shortDescription: {
+      type: String,
+    },
     isFeatured: {
       type: Boolean,
       default: false,

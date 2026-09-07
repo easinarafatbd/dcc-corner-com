@@ -1056,39 +1056,32 @@ export function Header() {
             <span>Hot Deals</span>
           </Link>
           <Link
-            href="/category/imported-chocolates"
+            href="/category/sauces"
+            className="px-3 py-1.5 bg-white border border-[#E5E7EB] rounded-full shrink-0 hover:border-[#163A32] shadow-2xs flex items-center gap-1.5"
+          >
+            <span>🥫</span>
+            <span>Sauces</span>
+          </Link>
+          <Link
+            href="/category/chocolates"
             className="px-3 py-1.5 bg-white border border-[#E5E7EB] rounded-full shrink-0 hover:border-[#163A32] shadow-2xs flex items-center gap-1.5"
           >
             <span>🍫</span>
             <span>Chocolates</span>
           </Link>
           <Link
-            href="/category/beverages"
+            href="/category/coffee"
             className="px-3 py-1.5 bg-white border border-[#E5E7EB] rounded-full shrink-0 hover:border-[#163A32] shadow-2xs flex items-center gap-1.5"
           >
             <span>☕</span>
             <span>Coffee</span>
           </Link>
           <Link
-            href="/category/chips-snacks"
+            href="/category/teas"
             className="px-3 py-1.5 bg-white border border-[#E5E7EB] rounded-full shrink-0 hover:border-[#163A32] shadow-2xs flex items-center gap-1.5"
           >
-            <span>🥨</span>
-            <span>Snacks</span>
-          </Link>
-          <Link
-            href="/category/cookies"
-            className="px-3 py-1.5 bg-white border border-[#E5E7EB] rounded-full shrink-0 hover:border-[#163A32] shadow-2xs flex items-center gap-1.5"
-          >
-            <span>🍪</span>
-            <span>Cookies</span>
-          </Link>
-          <Link
-            href="/category/instant-noodles"
-            className="px-3 py-1.5 bg-white border border-[#E5E7EB] rounded-full shrink-0 hover:border-[#163A32] shadow-2xs flex items-center gap-1.5"
-          >
-            <span>🍜</span>
-            <span>Ramen</span>
+            <span>🍵</span>
+            <span>Teas</span>
           </Link>
           <Link
             href="/checkout"

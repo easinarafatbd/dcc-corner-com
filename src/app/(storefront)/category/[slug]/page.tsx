@@ -11,14 +11,35 @@ import { cache } from "react";
 
 export const revalidate = 60;
 
+const slugAliases: Record<string, string[]> = {
+  'sauces': ['sauces', 'imported-sauces', 'sauce'],
+  'imported-sauces': ['sauces', 'imported-sauces'],
+  'chocolates': ['chocolates', 'imported-chocolates', 'imported-chocolate', 'chocolate'],
+  'imported-chocolate': ['chocolates', 'imported-chocolate', 'imported-chocolates'],
+  'imported-chocolates': ['chocolates', 'imported-chocolate', 'imported-chocolates'],
+  'coffee': ['coffee', 'imported-coffee', 'beverages', 'coffee-beverages'],
+  'imported-coffee': ['coffee', 'imported-coffee', 'beverages', 'coffee-beverages'],
+  'beverages': ['coffee', 'imported-coffee', 'beverages', 'coffee-beverages'],
+  'coffee-beverages': ['coffee', 'imported-coffee', 'beverages', 'coffee-beverages'],
+  'teas': ['teas', 'imported-teas', 'tea'],
+  'imported-teas': ['teas', 'imported-teas']
+};
+
 const getCategoryData = cache(async (rawSlug: string) => {
   try {
     await connectToDatabase();
-    const slug = decodeURIComponent(rawSlug).trim();
+    const slug = decodeURIComponent(rawSlug).trim().toLowerCase();
     
-    // Case-insensitive match on slug
+    // Look up aliases or fallback to exact regex match
+    const candidateSlugs = slugAliases[slug] || [slug];
+    const candidateRegexes = candidateSlugs.map(s => new RegExp(`^${s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`, 'i'));
+
+    // Case-insensitive match on slug or aliases or category name
     const category = await Category.findOne({ 
-      slug: { $regex: new RegExp(`^${slug.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`, 'i') } 
+      $or: [
+        { slug: { $in: candidateRegexes } },
+        { name: { $in: candidateRegexes } }
+      ]
     }).lean();
     
     if (!category) return null;

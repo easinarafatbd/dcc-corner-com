@@ -62,7 +62,29 @@ async function getShopData(searchParams: any) {
   
   // 2. Category Filter
   if (searchParams.category) {
-    const categoryDoc = await Category.findOne({ slug: searchParams.category });
+    const rawCat = searchParams.category.trim().toLowerCase();
+    const slugAliases: Record<string, string[]> = {
+      'sauces': ['sauces', 'imported-sauces', 'sauce'],
+      'imported-sauces': ['sauces', 'imported-sauces'],
+      'chocolates': ['chocolates', 'imported-chocolates', 'imported-chocolate', 'chocolate'],
+      'imported-chocolate': ['chocolates', 'imported-chocolate', 'imported-chocolates'],
+      'imported-chocolates': ['chocolates', 'imported-chocolate', 'imported-chocolates'],
+      'coffee': ['coffee', 'imported-coffee', 'beverages', 'coffee-beverages'],
+      'imported-coffee': ['coffee', 'imported-coffee', 'beverages', 'coffee-beverages'],
+      'beverages': ['coffee', 'imported-coffee', 'beverages', 'coffee-beverages'],
+      'coffee-beverages': ['coffee', 'imported-coffee', 'beverages', 'coffee-beverages'],
+      'teas': ['teas', 'imported-teas', 'tea'],
+      'imported-teas': ['teas', 'imported-teas']
+    };
+    const candidates = slugAliases[rawCat] || [rawCat];
+    const candidateRegexes = candidates.map(s => new RegExp(`^${s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`, 'i'));
+
+    const categoryDoc = await Category.findOne({ 
+      $or: [
+        { slug: { $in: candidateRegexes } },
+        { name: { $in: candidateRegexes } }
+      ]
+    });
     if (categoryDoc) {
       query.category = categoryDoc._id;
     }
