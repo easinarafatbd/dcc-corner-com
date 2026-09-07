@@ -165,7 +165,7 @@ export default function DashboardPage() {
                 </div>
               </div>
               <p className="text-base font-black text-[#163A32] truncate">Bashundhara R/A</p>
-              <p className="text-[11px] text-[#6B7280] mt-0.5">2-Hour Express Delivery active</p>
+              <p className="text-[11px] text-[#6B7280] mt-0.5">24 Hours in Bashundhara</p>
             </div>
           </div>
 

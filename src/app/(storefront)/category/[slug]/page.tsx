@@ -77,21 +77,21 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
   return {
     title: `${categoryName} — Imported Collection | DCC Corner`,
-    description: `Shop authentic imported ${categoryName} at DCC Corner. Discover top global brands with 2-Hour Express Delivery in Bashundhara R/A, Dhaka.`,
+    description: `Shop authentic imported ${categoryName} at DCC Corner. Discover top global brands with 24 Hours Delivery in Bashundhara R/A, Dhaka.`,
     keywords: [
       categoryName,
       `Imported ${categoryName} Bangladesh`,
       `Buy ${categoryName} Dhaka`,
       'DCC Corner',
       'DCC Corner Bashundhara',
-      'Bashundhara express delivery'
+      '24 hours delivery in Bashundhara'
     ],
     alternates: {
       canonical: `https://dcccorner.com/category/${data.category.slug}`,
     },
     openGraph: {
       title: `${categoryName} — Imported Collection | DCC Corner`,
-      description: `Shop authentic imported ${categoryName} at DCC Corner with 2-Hour Express Delivery.`,
+      description: `Shop authentic imported ${categoryName} at DCC Corner with 24 Hours Delivery in Bashundhara.`,
       url: `https://dcccorner.com/category/${data.category.slug}`,
       siteName: 'DCC Corner',
       images: [

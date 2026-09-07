@@ -41,7 +41,7 @@ export function HeroSlider({
     },
     {
       _id: "default-3",
-      title: "Wholesale Super-Shop Prices, 2-Hour Express Delivery",
+      title: "Wholesale Super-Shop Prices, 24 Hours Delivery in Bashundhara",
       imageUrl: "https://images.unsplash.com/photo-1587049352847-4a222e784d38?q=80&w=1600&auto=format&fit=crop",
       linkUrl: "/shop?offers=true",
     }

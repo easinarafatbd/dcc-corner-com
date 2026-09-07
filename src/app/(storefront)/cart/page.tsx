@@ -157,7 +157,7 @@ export default function CartPage() {
             
             <div className="pt-2 text-[11px] text-[#6B8F71] font-bold flex items-center justify-center gap-1.5">
               <Truck className="w-3.5 h-3.5" />
-              <span>Under 2-Hour Express Delivery in Bashundhara</span>
+              <span>24 Hours Delivery in Bashundhara</span>
             </div>
           </div>
         </div>

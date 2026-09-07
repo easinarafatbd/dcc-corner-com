@@ -10,8 +10,8 @@ export const metadata: Metadata = {
 export default function FAQPage() {
   const faqs = [
     {
-      q: "How fast is Bashundhara Express Delivery?",
-      a: "Our dedicated express delivery network operates throughout Bashundhara R/A (Block A through N). Orders placed between 9:00 AM and 10:00 PM are delivered within 2 hours.",
+      q: "How fast is delivery in Bashundhara?",
+      a: "Our dedicated delivery network operates throughout Bashundhara R/A (Block A through N). Orders are delivered within 24 hours in Bashundhara.",
       icon: Truck,
     },
     {

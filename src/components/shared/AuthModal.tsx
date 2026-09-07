@@ -184,7 +184,7 @@ export function AuthModal() {
           </h3>
           <p className="text-xs text-white/80 mt-1 leading-relaxed">
             {mode === "signup" 
-              ? "Join DCC Corner for wholesale rates & 2-hr Bashundhara express delivery."
+              ? "Join DCC Corner for wholesale rates & 24 hours delivery in Bashundhara."
               : "Sign in with your phone number or email to manage your orders."}
           </p>
 

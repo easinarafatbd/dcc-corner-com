@@ -31,7 +31,7 @@ export default function AboutPage() {
           At DCC Corner, our passion is curating the world's most beloved snack brands — from Swiss and Belgian chocolates to Japanese matcha treats, American sodas, and European wafers. We source directly through verified international channels to ensure authenticity and peak product freshness.
         </p>
         <p className="text-sm sm:text-base text-[#4B5563] leading-relaxed">
-          Based in Bashundhara Residential Area, Dhaka, we operate our dedicated **Bashundhara Express Delivery** network, getting your cravings delivered to your doorstep within 2 hours.
+          Based in Bashundhara Residential Area, Dhaka, we operate our dedicated **Bashundhara Delivery** network, getting your cravings delivered to your doorstep within 24 hours in Bashundhara.
         </p>
       </div>
 
@@ -49,8 +49,8 @@ export default function AboutPage() {
           <div className="w-12 h-12 bg-white rounded-2xl flex items-center justify-center mx-auto mb-4 text-[#163A32] shadow-2xs">
             <Truck className="w-6 h-6" />
           </div>
-          <h3 className="font-extrabold text-base text-[#111827] mb-1">2-Hour Express</h3>
-          <p className="text-xs text-[#6B7280]">Lightning-fast delivery across all blocks of Bashundhara R/A.</p>
+          <h3 className="font-extrabold text-base text-[#111827] mb-1">24 Hours in Bashundhara</h3>
+          <p className="text-xs text-[#6B7280]">Reliable 24 hours delivery across all blocks of Bashundhara R/A.</p>
         </div>
 
         <div className="bg-[#F7F8F5] p-6 rounded-3xl border border-[#E5E7EB] text-center">

@@ -133,7 +133,7 @@ export function MobileMenu() {
                 >
                   <div className="flex items-center gap-2">
                     <Truck className="w-4 h-4 text-[#D6A84F]" />
-                    <span>Bashundhara Express (2-Hour)</span>
+                    <span>Bashundhara Delivery (24 Hours)</span>
                   </div>
                   <ChevronRight className="w-4 h-4 text-[#D6A84F]" />
                 </Link>

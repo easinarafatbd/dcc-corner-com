@@ -32,7 +32,7 @@ import { WishlistHoverPreview } from "./WishlistHoverPreview";
 import { SearchAutocomplete } from "./SearchAutocomplete";
 
 const deliveryLocations = [
-  { label: "Bashundhara R/A (Block A - N)", flag: "🇧🇩", code: "BD", sub: "⚡ Express 2-Hour Delivery" },
+  { label: "Bashundhara R/A (Block A - N)", flag: "🇧🇩", code: "BD", sub: "⚡ 24 Hours in Bashundhara" },
   { label: "Gulshan & Banani, Dhaka", flag: "🇧🇩", code: "BD", sub: "Same-Day Delivery" },
   { label: "Uttara & Dhanmondi, Dhaka", flag: "🇧🇩", code: "BD", sub: "Same-Day Delivery" },
   { label: "All Dhaka City", flag: "🇧🇩", code: "BD", sub: "Standard Delivery (৳100)" },
@@ -919,15 +919,15 @@ export function Header() {
                     <ul className="space-y-2 text-xs font-semibold text-[#4B5563]">
                       <li className="flex items-center justify-between p-2 rounded-xl bg-[#F7F8F5]">
                         <span className="font-bold text-[#111827]">Block A, B, C, D, E</span>
-                        <span className="text-[11px] text-[#163A32] font-black">⚡ 1.5 - 2 Hours</span>
+                        <span className="text-[11px] text-[#163A32] font-black">⚡ 24 Hours Delivery</span>
                       </li>
                       <li className="flex items-center justify-between p-2 rounded-xl bg-[#F7F8F5]">
                         <span className="font-bold text-[#111827]">Block F, G, H, I, J</span>
-                        <span className="text-[11px] text-[#163A32] font-black">⚡ 2 Hours</span>
+                        <span className="text-[11px] text-[#163A32] font-black">⚡ 24 Hours Delivery</span>
                       </li>
                       <li className="flex items-center justify-between p-2 rounded-xl bg-[#F7F8F5]">
                         <span className="font-bold text-[#111827]">Block K, L, M, N & Beyond</span>
-                        <span className="text-[11px] text-[#163A32] font-black">⚡ 2 - 2.5 Hours</span>
+                        <span className="text-[11px] text-[#163A32] font-black">⚡ 24 Hours Delivery</span>
                       </li>
                     </ul>
                   </div>
@@ -1088,7 +1088,7 @@ export function Header() {
             className="px-3 py-1.5 bg-[#163A32] text-[#D6A84F] border border-[#163A32] rounded-full shrink-0 flex items-center gap-1.5 shadow-2xs font-extrabold"
           >
             <Truck className="w-3.5 h-3.5" />
-            <span>2-Hr Express</span>
+            <span>24-Hr Delivery</span>
           </Link>
           <Link
             href="/track-order"

@@ -15,7 +15,7 @@ import { cache } from 'react';
 
 export const metadata: Metadata = {
   title: 'DCC Corner — Premium Imported Chocolates & Snacks in Bashundhara, Dhaka',
-  description: 'Shop 100% genuine imported chocolates, Korean ramen, international beverages, and gourmet chips at DCC Corner Bashundhara. 2-Hour Express Delivery across Dhaka.',
+  description: 'Shop 100% genuine imported chocolates, Korean ramen, international beverages, and gourmet chips at DCC Corner Bashundhara. 24 Hours Delivery in Bashundhara.',
   keywords: [
     'DCC Corner',
     'DCC Corner Bashundhara',
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     'DCC Corner BD',
     'Imported chocolates Bangladesh',
     'Imported snacks Dhaka',
-    'Bashundhara express delivery',
+    '24 hours delivery in Bashundhara',
     'Wholesale chocolates BD'
   ],
   alternates: {
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'DCC Corner — Premium Imported Chocolates & Snacks in Bashundhara',
-    description: '100% genuine imported chocolates, confectionery, and snacks with 2-Hour Express Delivery in Bashundhara R/A.',
+    description: '100% genuine imported chocolates, confectionery, and snacks with 24 Hours Delivery in Bashundhara R/A.',
     url: 'https://dcccorner.com',
     siteName: 'DCC Corner',
     images: [

@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     template: "%s | DCC Corner",
     default: "DCC Corner — Premium Imported Chocolates, Snacks & Confectionery in Bashundhara",
   },
-  description: "DCC Corner is the #1 premier destination in Bashundhara R/A, Dhaka for 100% authentic imported chocolates, confectionery, Korean ramen, beverages & gourmet snacks with 2-hour express delivery.",
+  description: "DCC Corner is the #1 premier destination in Bashundhara R/A, Dhaka for 100% authentic imported chocolates, confectionery, Korean ramen, beverages & gourmet snacks with 24 hours delivery in Bashundhara.",
   keywords: [
     "DCC Corner",
     "DCC Corner Bashundhara",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     "Imported chocolates Bangladesh",
     "Premium imported snacks Dhaka",
     "Bashundhara R/A grocery delivery",
-    "2 hour express delivery Bashundhara",
+    "24 hours delivery in Bashundhara",
     "Wholesale imported confectionery BD",
     "Lindt chocolate Bangladesh",
     "Ferrero Rocher wholesale BD",
@@ -64,6 +64,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://dcccorner.com",
   },
+  verification: {
+    google: "google3b83c0c822781631",
+  },
   openGraph: {
     title: "DCC Corner — Premium Imported Chocolates & Snacks in Bashundhara",
     description: "100% genuine imported chocolates, Korean ramen, gourmet confectionery, and international snacks delivered to your doorstep in Bashundhara R/A.",
@@ -83,7 +86,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "DCC Corner — Premium Imported Chocolates & Snacks in Bashundhara",
-    description: "100% genuine imported chocolates, confectionery & snacks with 2-Hour Express Delivery in Bashundhara R/A, Dhaka.",
+    description: "100% genuine imported chocolates, confectionery & snacks with 24 Hours Delivery in Bashundhara R/A, Dhaka.",
     images: ["/og-image.jpg"],
     creator: "@dcccorner",
   },
@@ -110,7 +113,7 @@ const organizationSchema = {
   "url": "https://dcccorner.com",
   "logo": "https://dcccorner.com/images/logo.png",
   "image": "https://dcccorner.com/og-image.jpg",
-  "description": "DCC Corner is the leading imported snacks, chocolates, beverages and gourmet confectionery store in Bashundhara R/A, Dhaka with 2-hour express delivery.",
+  "description": "DCC Corner is the leading imported snacks, chocolates, beverages and gourmet confectionery store in Bashundhara R/A, Dhaka with 24 hours delivery in Bashundhara.",
   "telephone": "+8801700000000",
   "email": "support@dcccorner.com",
   "priceRange": "৳৳",

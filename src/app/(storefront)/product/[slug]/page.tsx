@@ -45,14 +45,14 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
   return {
     title: `${product.name} | Buy Online | DCC Corner`,
-    description: `${cleanDescription} — Order authentic imported ${product.name} with 2-Hour Express Delivery in Bashundhara R/A, Dhaka.`,
+    description: `${cleanDescription} — Order authentic imported ${product.name} with 24 Hours Delivery in Bashundhara R/A, Dhaka.`,
     keywords: [
       product.name,
       `Buy ${product.name} Bangladesh`,
       `${product.name} price in BD`,
       product.category?.name || 'Imported snacks',
       'DCC Corner',
-      'Bashundhara express delivery',
+      '24 hours delivery in Bashundhara',
       'Authentic imported goods'
     ],
     alternates: {
@@ -305,8 +305,8 @@ export default async function ProductDetailsPage({ params }: { params: Promise<{
                 <Truck className="w-5 h-5 text-[#163A32]" />
               </div>
               <div>
-                <p className="font-bold text-xs sm:text-sm text-[#111827]">Bashundhara Express</p>
-                <p className="text-[11px] text-[#6B7280]">2-Hour express delivery</p>
+                <p className="font-bold text-xs sm:text-sm text-[#111827]">Bashundhara Delivery</p>
+                <p className="text-[11px] text-[#6B7280]">24 Hours in Bashundhara</p>
               </div>
             </div>
           </div>

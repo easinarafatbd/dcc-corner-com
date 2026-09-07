@@ -2,8 +2,8 @@ import { Truck, Clock, MapPin, ShieldCheck } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Shipping Policy & Express Delivery | DCC Corner",
-  description: "Shipping rates, delivery schedules, and 2-Hour Bashundhara Express terms at DCC Corner.",
+  title: "Shipping Policy & Delivery | DCC Corner",
+  description: "Shipping rates, delivery schedules, and 24 Hours Delivery terms in Bashundhara at DCC Corner.",
 };
 
 export default function ShippingPolicyPage() {
@@ -24,10 +24,10 @@ export default function ShippingPolicyPage() {
       <div className="space-y-6 bg-white rounded-3xl p-6 sm:p-10 border border-[#E5E7EB] shadow-xs text-[#4B5563] text-sm leading-relaxed mb-8">
         <div>
           <h2 className="text-lg font-black text-[#163A32] mb-2 flex items-center gap-2">
-            <Clock className="w-5 h-5 text-[#6B8F71]" /> 1. Bashundhara Express (Under 2 Hours)
+            <Clock className="w-5 h-5 text-[#6B8F71]" /> 1. Bashundhara Delivery (Within 24 Hours)
           </h2>
           <p>
-            For all residents of Bashundhara R/A (Blocks A, B, C, D, E, F, G, H, I, J, K, L, M, N), we offer an ultra-fast 2-hour express delivery service for a flat fee of **৳60**. Orders placed between 9:00 AM and 10:00 PM will be processed and dispatched immediately.
+            For all residents of Bashundhara R/A (Blocks A, B, C, D, E, F, G, H, I, J, K, L, M, N), we offer 24 hours delivery service in Bashundhara for a flat fee of **৳60**. Orders placed will be processed and dispatched swiftly to your doorstep.
           </p>
         </div>
 
@@ -36,7 +36,7 @@ export default function ShippingPolicyPage() {
             <MapPin className="w-5 h-5 text-[#6B8F71]" /> 2. Dhaka Metro & Nationwide Courier
           </h2>
           <p>
-            Outside Bashundhara R/A, we deliver across Dhaka Metro within 24 hours (flat fee ৳100) and nationwide across Bangladesh within 48 to 72 hours via verified courier services.
+            Outside Bashundhara R/A, we deliver across Dhaka Metro within 24 to 48 hours (flat fee ৳100) and nationwide across Bangladesh within 48 to 72 hours via verified courier services.
           </p>
         </div>
 
