@@ -1,5 +1,4 @@
 import mongoose from 'mongoose';
-import { defineModel } from '@/lib/db';
 
 const reviewSchema = new mongoose.Schema(
   {
@@ -109,6 +108,6 @@ const productSchema = new mongoose.Schema(
   }
 );
 
-const Product = defineModel('Product', productSchema);
+const Product = mongoose.models.Product || mongoose.model('Product', productSchema);
 
 export default Product;

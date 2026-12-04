@@ -1,5 +1,4 @@
 import mongoose from 'mongoose';
-import { defineModel } from '@/lib/db';
 
 const orderSchema = new mongoose.Schema(
   {
@@ -87,6 +86,6 @@ const orderSchema = new mongoose.Schema(
   }
 );
 
-const Order = defineModel('Order', orderSchema);
+const Order = mongoose.models.Order || mongoose.model('Order', orderSchema);
 
 export default Order;
