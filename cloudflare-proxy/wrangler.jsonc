@@ -1,0 +1,11 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "dcccorner-proxy",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "dcccorner.com", "custom_domain": true },
+    { "pattern": "www.dcccorner.com", "custom_domain": true }
+  ]
+}
