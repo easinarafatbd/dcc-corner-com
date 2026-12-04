@@ -1,4 +1,5 @@
 import mongoose from 'mongoose';
+import { defineModel } from '@/lib/db';
 
 const pushSubscriptionSchema = new mongoose.Schema(
   {
@@ -23,6 +24,6 @@ const pushSubscriptionSchema = new mongoose.Schema(
   }
 );
 
-const PushSubscription = mongoose.models.PushSubscription || mongoose.model('PushSubscription', pushSubscriptionSchema);
+const PushSubscription = defineModel('PushSubscription', pushSubscriptionSchema);
 
 export default PushSubscription;

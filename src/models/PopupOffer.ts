@@ -1,4 +1,5 @@
 import mongoose from 'mongoose';
+import { defineModel } from '@/lib/db';
 
 const popupOfferSchema = new mongoose.Schema(
   {
@@ -20,6 +21,6 @@ const popupOfferSchema = new mongoose.Schema(
   }
 );
 
-const PopupOffer = mongoose.models.PopupOffer || mongoose.model('PopupOffer', popupOfferSchema);
+const PopupOffer = defineModel('PopupOffer', popupOfferSchema);
 
 export default PopupOffer;

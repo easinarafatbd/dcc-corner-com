@@ -1,4 +1,5 @@
 import mongoose from 'mongoose';
+import { defineModel } from '@/lib/db';
 
 const bannerSchema = new mongoose.Schema(
   {
@@ -67,6 +68,6 @@ if (mongoose.models.Banner) {
   delete (mongoose.models as any).Banner;
 }
 
-const Banner = mongoose.model('Banner', bannerSchema);
+const Banner = defineModel('Banner', bannerSchema);
 
 export default Banner;

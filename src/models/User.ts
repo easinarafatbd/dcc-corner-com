@@ -1,4 +1,5 @@
 import mongoose from 'mongoose';
+import { defineModel } from '@/lib/db';
 import bcrypt from 'bcryptjs';
 
 const userSchema = new mongoose.Schema(
@@ -70,6 +71,6 @@ userSchema.methods.matchPassword = async function (enteredPassword: string) {
   return await bcrypt.compare(enteredPassword, this.password);
 };
 
-const User = mongoose.models.User || mongoose.model('User', userSchema);
+const User = defineModel('User', userSchema);
 
 export default User;

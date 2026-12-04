@@ -1,4 +1,5 @@
 import mongoose from 'mongoose';
+import { defineModel } from '@/lib/db';
 
 const categorySchema = new mongoose.Schema(
   {
@@ -27,6 +28,6 @@ const categorySchema = new mongoose.Schema(
   }
 );
 
-const Category = mongoose.models.Category || mongoose.model('Category', categorySchema);
+const Category = defineModel('Category', categorySchema);
 
 export default Category;
